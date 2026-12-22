@@ -2,6 +2,8 @@
 
 A minimal Three.js experiment extracted from [Kenzan](https://kenzannyorai.com/en) — sketch an ink koi on a 2D canvas and watch it swim into a quiet 3D lotus pond.
 
+[Try the live demo](https://xp20220226-ux.github.io/kenzan-ink-koi-demo/)
+
 ![Four painted koi swimming among lotus leaves](docs/preview.jpg)
 
 Choose **Draw a Koi**, sketch from tail to head with the head on the right, then choose **Release**. Tap the water to make ripples. The first interaction starts the water sounds. Use the sound control to mute them.
