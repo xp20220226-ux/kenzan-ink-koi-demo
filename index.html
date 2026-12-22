@@ -8,9 +8,9 @@
     />
     <meta name="theme-color" content="#122e2f" />
     <link rel="icon" href="data:," />
-    <title>Kenzan — Ink Koi</title>
-    <script type="module" crossorigin src="./assets/index-CzBML8XJ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BotTA9iV.css">
+    <title>Kenzan — Ink Koi</title>
+    <script type="module" crossorigin src="/kenzan-ink-koi-demo/assets/index-BIj7TlCP.js"></script>
+    <link rel="stylesheet" crossorigin href="/kenzan-ink-koi-demo/assets/index-FFZ8s428.css">
   </head>
   <body>
     <main>
@@ -34,13 +34,18 @@
           ><span>Sound off</span>
         </button>
       </header>
-      <button id="draw">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path
-            d="M9 14C10 11 19 2 22 2c0 3-9 12-12 13M9 14C3 12 6 19 2 20c5 1 10-1 8-5Z"
-          /></svg
-        >Draw a Koi
-      </button>
+      <div class="pond-actions">
+        <button id="draw">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M9 14C10 11 19 2 22 2c0 3-9 12-12 13M9 14C3 12 6 19 2 20c5 1 10-1 8-5Z"
+            /></svg
+          >Draw a Koi
+        </button>
+        <a id="full-garden" href="https://kenzannyorai.com/en" target="_blank" rel="noopener" aria-label="Explore the full garden (opens in a new tab)" hidden>
+          Explore the full garden <span aria-hidden="true">&#8599;</span>
+        </a>
+      </div>
       <dialog aria-labelledby="title">
         <div class="row">
           <h2 id="title">Draw a Koi</h2>
@@ -68,6 +73,6 @@
         </div>
         <button id="release" disabled>Release</button>
       </dialog>
-    </main>
+    </main>
   </body>
 </html>
