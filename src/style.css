@@ -89,11 +89,41 @@ button svg {
 #sound[aria-pressed='false'] svg {
   opacity: 0.6;
 }
-#draw {
+.pond-actions {
   position: absolute;
-  bottom: max(6%, env(safe-area-inset-bottom));
+  bottom: max(6%, calc(44px + env(safe-area-inset-bottom, 0px)));
   left: 50%;
   transform: translateX(-50%);
+}
+#full-garden:not([hidden]) {
+  position: absolute;
+  inset: 100% auto auto 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0 12px;
+  white-space: nowrap;
+  color: #faf4e3;
+  font: 14px Georgia, serif;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+  text-shadow: 0 1px 4px #082522, 0 0 12px #082522;
+  animation: garden-link-in 0.55s ease-out both;
+}
+#full-garden:focus-visible {
+  border-radius: 8px;
+  outline: 2px solid #f9f2df;
+  outline-offset: -5px;
+}
+@keyframes garden-link-in {
+  from { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #full-garden:not([hidden]) { animation: none; }
+}
+#draw {
   min-height: 56px;
   padding: 0 30px;
   background: #f9f2df;

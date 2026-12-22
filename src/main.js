@@ -104,9 +104,12 @@ function touch(x, y) {
 }
 canvas.onpointerdown = (e) =>
   touch(e.clientX / innerWidth, 1 - e.clientY / innerHeight);
+const fullGarden = document.querySelector('#full-garden');
+let gardenReveal;
 boardUI((c) => {
   shoal.add(c, true);
   touch(0.5, 0.456);
+  gardenReveal ??= window.setTimeout(() => { fullGarden.hidden = false; }, 900);
 });
 
 const textures = padTextures();
